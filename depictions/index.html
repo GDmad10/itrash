@@ -12,28 +12,25 @@
   <script type="text/javascript" src="js/data-loader-engine.js"></script>
   <script type="text/javascript" src="js/ios_version_check.js"></script>
    <script type="text/javascript" src="js/content-blocks-index.js"></script>
-  <script type="text/javascript">
-
+<script type="text/javascript">
 	bundleid = $.QueryString['p'];
 
 	var contentBlocks = getContentBlocks();
 
-    $( document ).ready(function() {
-		//return;
+	$( document ).ready(function() {
 		populateContentBlocks(
 			(bundleid+"/info.xml"),
 			contentBlocks,
-			() => {
-                $("#packageError").show();
-				$("#packageInformation").hide();				
+			function() {
+				$("#packageError").show();
+				$("#packageInformation").hide();
 			},
-			(xml) => {
+			function(xml) {
 				document.title = $(xml).find("package>name").text();
 			}
-		)
-
-    }); // ready
-  </script>
+		);
+	});
+</script>
 </head>
 <body>
 <br />
