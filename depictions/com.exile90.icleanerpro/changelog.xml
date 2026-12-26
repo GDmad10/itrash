@@ -1,0 +1,7 @@
+<changelog>
+	<changes>
+		<version>7.10.0</version>
+		<change>First stable release supporting iOS 15 and iOS 16</change>
+		<change>General improvements and bug fixes</change>
+	</changes>
+</changelog>

@@ -1,0 +1,29 @@
+<package>
+	<id>com.exile90.icleanerpro</id>
+	<name>iCleaner Pro</name>
+	<version>7.10.0</version>
+	<compatibility>
+		<firmware>
+			<miniOS>4.0</miniOS>
+			<otherVersions>supported</otherVersions>
+		</firmware>
+	</compatibility>
+	<dependencies>
+		<package>findutils</package>
+	</dependencies>
+	<descriptionlist>
+		<description>The first real iOS system cleanup and management utility.</description>
+		<description>Removes unnecessary files from your device—including app caches, temporary files, browser history, cookies, unused language packs, and OTA software updates—to reclaim storage space.</description>
+		<description>Includes Pro tools to toggle MobileSubstrate addons (tweaks), manage launch daemons, clean preference files, and customize file-type cleanup rules.</description>
+	</descriptionlist>
+	<screenshots></screenshots>
+	<changelog>
+		<change>iOS 15 support and bug fixes</change>
+	</changelog>
+	<links>
+		<link>
+			<name>Official Homepage</name>
+			<url>http://ib-soft.net</url>
+		</link>
+	</links>
+</package>
